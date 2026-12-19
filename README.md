@@ -3,10 +3,10 @@
   <img src="./assets/via54-icon-128.png?v=62" alt="via54Report" width="64" height="64" />
   <br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/via54lab-lockup-horizontal-dark.svg?v=70" />
-    <img src="./assets/via54lab-lockup-horizontal.svg?v=70" alt="via54Lab" height="28" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/via54lab-mark-dark.svg?v=71" />
+    <img src="./assets/via54lab-mark.svg?v=71" alt="54" height="36" />
   </picture>
-  <p><strong>via54Report</strong> · <a href="https://via54.net/index/">via54Lab · Scalable Automation Lab</a></p>
+  <p><strong>via54Report</strong></p>
 </div>
 <!-- via54Lab-brand-header:end -->
 
@@ -57,3 +57,15 @@ pip install -r requirements.txt
 # 运行校对与填写
 python src/main.py fill --source ./data/sales_raw.xlsx --template ./config/report_templates/monthly_template.xlsx --output ./output/monthly_report_2026_08.xlsx
 ```
+
+<!-- via54Lab-brand-footer:start -->
+<br/>
+---
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/via54lab-lockup-horizontal-dark.svg?v=71" />
+    <img src="./assets/via54lab-lockup-horizontal.svg?v=71" alt="via54Lab · Scalable Automation Lab" height="30" />
+  </picture>
+  <p><sub><a href="https://via54.net/index/">via54Lab · Scalable Automation Lab</a> · Brand Protocol v7.1 (D4)</sub></p>
+</div>
+<!-- via54Lab-brand-footer:end -->
