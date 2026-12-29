@@ -1,3 +1,25 @@
+<!-- via54-gh-hero:start -->
+# via54Report — 销售报表自动填写与校对工具
+
+> 读取本地销售数据、按模板填表，再把填好的表逐项对账——空值、负值、总计不等、一个产品挂多个厂家，全部在命令行里点名报出。
+
+**核心能力**
+
+- `fill` 一条命令完成「读源数据 → 写模板 → 自动校对」，源文件支持 xlsx / xls / csv
+- 三类必查：单项值合法性（空值 / 负值 / 0）、总计行与其余行累加对账（容差 0.01）、品规与生产厂家「一产品多厂家」冲突
+- 列名模糊匹配中英文关键词（销售/金额/qty、产品/品规、厂家/manufacturer、区域/region），表头不改名也能跑
+- `verify` 可对已有报表单独复校；校对不通过进程退出码为 1，可直接接进 CI 或定时任务
+
+**快速开始**
+
+```bash
+pip install -r requirements.txt
+python src/main.py fill --source ./data/sales_raw.xlsx --template ./config/report_templates/monthly_template.xlsx --output ./out.xlsx
+```
+
+文档索引：[llms.txt](./llms.txt) · 完整说明见下方原有章节。
+<!-- via54-gh-hero:end -->
+
 <!-- via54Lab-brand-header:start -->
 <div align="center">
   <img src="./assets/via54-icon-128.png?v=70" alt="via54Report" width="64" height="64" />
@@ -12,7 +34,6 @@
 
 <div align="center">
 
-# via54Report
 
 > **🌐 Language**: [🇨🇳 中文](#) (current) | [🇺🇸 English](./README_EN.md)
 >
@@ -22,7 +43,6 @@
 
 ---
 
-# via54Report — 销售报表自动填写与校对工具
 
 本项目是销售报表自动化处理的独立工具，用于拉取本地数据并自动填写、校对销售报表。
 
