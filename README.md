@@ -1,3 +1,5 @@
+> **[Merged into `via54Plugin/via54lab_report` (2026-12-30)]** 本仓 CLI（`src/main.py`）已并入 [`via54Plugin/via54lab_report/`](../via54Plugin/via54lab_report/) 并补充单元测试，线上 `via54_core` MCP 直接调用该子包。本仓保留只读过渡备份。
+
 <!-- via54-gh-hero:start -->
 # via54Report — 销售报表自动填写与校对工具
 
